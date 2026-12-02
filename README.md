@@ -40,8 +40,11 @@ and one day ,,
 <details>
 <summary>Links</summary>
 Blocked people: https://homicidal-liu.straw.page
+
 Fictionkins: https://pluralkit.xyz/s/shwhcx
+
 Pronouns page: https://en.pronouns.page/@Kaleb_or_Kasper
+
 About me: https://docs.google.com/document/d/1eHRuG2C5td9F9oyShRexqH7v7yG_jjb4pNSMFnqYdQE/edit?tab=t.fpkgoykapkv6
 </div>
 
