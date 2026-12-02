@@ -37,7 +37,7 @@ and one day ,,
 <img width="850" height="240" alt="image" src="https://github.com/user-attachments/assets/00d95430-4801-429b-9d81-ae360a34227a" />
 
 
-<p align="center"> 
+<p align="center"/p> 
 <details>
 <summary>𝙀xtra</summary>
 Im a very socially awkward person and I may not interact with you mainly because of my own fears and just being shy (im so so sorry-) PLEASEEEE cuddle or whisper me first I might find the courage to respond again im sorry 😭
