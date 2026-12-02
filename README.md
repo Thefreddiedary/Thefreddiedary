@@ -36,6 +36,14 @@ and one day ,,
 <p align="center">
 <img width="850" height="240" alt="image" src="https://github.com/user-attachments/assets/00d95430-4801-429b-9d81-ae360a34227a" />
 
+<div align="center">
+<details>
+<summary>Links</summary>
+Blocked people: https://homicidal-liu.straw.page
+Fictionkins: https://pluralkit.xyz/s/shwhcx
+Pronouns page: https://en.pronouns.page/@Kaleb_or_Kasper
+About me: https://docs.google.com/document/d/1eHRuG2C5td9F9oyShRexqH7v7yG_jjb4pNSMFnqYdQE/edit?tab=t.fpkgoykapkv6
+</div>
 
 <div align="center">
 <details>
