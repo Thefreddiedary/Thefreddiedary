@@ -8,7 +8,7 @@ Welcome to my profile !
 Go nominate yourself here ! 
 
 <p align="center" /p>
-<a href="(https://pokemonnominations.atabook.org/?page=1)"><img width="250" height="200" src="https://github.com/user-attachments/assets/d885a9da-f889-4d3c-979e-63b2ccd5b883"/>
+<a href="https://pokemonnominations.atabook.org/?page=1"><img width="250" height="200" src="https://github.com/user-attachments/assets/d885a9da-f889-4d3c-979e-63b2ccd5b883"/>
 
 
 
