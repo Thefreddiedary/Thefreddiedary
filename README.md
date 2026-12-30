@@ -5,7 +5,7 @@ Welcome to my profile !
 <a href="https://homocidialliu.atabook.org/"><img width="250" height="200" src="https://github.com/user-attachments/assets/d885a9da-f889-4d3c-979e-63b2ccd5b883"/><a href="https://docs.google.com/document/d/1eHRuG2C5td9F9oyShRexqH7v7yG_jjb4pNSMFnqYdQE/edit?tab=t.m566qkx2d8o2"><img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/9d8a51d9-9f62-46db-ba15-d393f92a364f" />
 
 <p align="center" /p>
-CLOSED.
+CLOSED for now will return!
 
 <p align="center" /p>
 <img width="250" height="200" src="https://github.com/user-attachments/assets/d885a9da-f889-4d3c-979e-63b2ccd5b883"/>
